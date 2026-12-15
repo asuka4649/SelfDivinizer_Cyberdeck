@@ -1,0 +1,59 @@
+{
+  "1": {
+    "inputs": {
+      "enabled": true,
+      "swap_model": "inswapper_128.onnx",
+      "facedetection": "retinaface_resnet50",
+      "face_restore_model": "none",
+      "face_restore_visibility": 1,
+      "codeformer_weight": 0.5,
+      "detect_gender_input": "no",
+      "detect_gender_source": "no",
+      "input_faces_index": "0",
+      "source_faces_index": "0",
+      "console_log_level": 1,
+      "input_image": [
+        "7",
+        0
+      ],
+      "source_image": [
+        "9",
+        0
+      ]
+    },
+    "class_type": "ReActorFaceSwap",
+    "_meta": {
+      "title": "ReActor 🌌 Fast Face Swap"
+    }
+  },
+  "7": {
+    "inputs": {
+      "image": "amida.jpg"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "DEITY"
+    }
+  },
+  "9": {
+    "inputs": {
+      "image": "スクリーンショット 2026-10-06 135035.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "FACE"
+    }
+  },
+  "10": {
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  }
+}
